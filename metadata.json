@@ -1,0 +1,6 @@
+{
+  "name": "Eye Rest — Gentle Break Alarm",
+  "description": "A calm, eye-friendly 20-minute break reminder timer with peaceful bell chimes, living nature scenery, Bengali/English toggle, and floating mini-controller.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
